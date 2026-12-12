@@ -18,9 +18,14 @@ After initial setup, dictation works offline. Python and NVIDIA software are not
 Move and resize the pill, switch between horizontal and vertical layouts, or
 right-click to quit. Login and usage tracking are disabled in the current release.
 
+From version 2.1.4, dictation types directly without changing your clipboard.
+If insertion stops, the transcript stays available in memory; choose **Copy last
+transcript** from the tray only when you want to copy it. Some apps reject direct
+input; Qt-editor emoji input is guarded to avoid rearranging the text.
+
 ## Signature information
 
-Version 2.1.3 uses a **self-signed** code-signing certificate named Vidit Maheshwari.
+Current releases use a **self-signed** code-signing certificate named Vidit Maheshwari.
 This is not a certificate verified by a publicly trusted authority. Windows can
 still display unknown-publisher or SmartScreen warnings. A self-signature does
 not guarantee a warning-free installation or establish independent publisher trust.
